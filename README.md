@@ -1,61 +1,15 @@
-<div align="center">
+### Hey, I'm sydko
 
-```
-┌──────────────────────────────────────────────────────────┐
-│  > whoami                                                │
-│  sydko  //  someone you don't know of                    │
-│                                                          │
-│  > status                                                │
-│  quietly vibecoding & poking at AI experiments           │
-└──────────────────────────────────────────────────────────┘
-```
+Not here for the green squares or a 365-day commit streak. I mostly hang around GitHub to explore, curate useful corners of the open web, test random tools, and build stuff whenever an idea actually sounds fun.
 
-*You found a corner of the internet that isn't trying to network with you.*
+#### Vibe Coding & What I'm Up To
 
-</div>
+AI tools made building things genuinely fun again—less fighting boilerplate, more prototyping weird ideas and seeing what actually works.
 
----
+- **Contributing to [`awesome-ai-game-platforms`](https://github.com/rarelygoeshere/awesome-ai-game-platforms)** — tracking and curating AI-native game platforms, sandboxes, and interactive experiments.
+- **Vibe coding & AI tinkering** — poking at frontier models, testing how they handle math/logic/creative stuff, and spinning up small side projects.
+- **Open-web curating** — testing tools, links, and community resources worth keeping around.
 
-### `// about`
+#### Away From the Laptop
 
-This is the off-the-record workshop — a separate corner for:
-
-- **AI experiments** — half-baked ideas, prompt rabbit holes, and seeing what breaks
-- **Vibe coding** — building first, naming things later, deleting half of it by morning
-- **Miscellaneous internet artifacts** — small tools, weird prototypes, and whatever else catches my attention
-
-No resume. No hot takes. Just tinkering in the dark.
-
----
-
-### `// currently`
-
-```yaml
-mode:        building quietly
-fuel:        curiosity & questionable prompts
-visibility:  low
-status:      something is probably in progress
-```
-
----
-
-### `// index`
-
-Nothing pinned here yet — check back when something escapes the scratchpad.
-
-<!--
-Uncomment and customize whenever you want to feature projects or links:
-
-- **[Project Name](https://github.com/someoneyoudontknowof/repo-name)** — one-line description.
-
-### `// elsewhere`
-
-- [Website](https://example.com)
-- [X / Twitter](https://x.com/yourhandle)
--->
-
----
-
-<div align="center">
-<sub><i>if you weren't looking for this page, carry on. if you were — hey.</i></sub>
-</div>
+Usually out on an unplugged run, watching an unreasonable amount of sports, queueing up good music, or reading long-form data journalism.
