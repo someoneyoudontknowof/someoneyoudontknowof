@@ -1,15 +1,24 @@
-### Hey, I'm sydko
+### hey, i'm sydko
 
-Not here for the green squares or a 365-day commit streak. I mostly hang around GitHub to explore, curate useful corners of the open web, test random tools, and build stuff whenever an idea actually sounds fun.
+just here, mostly living between runs, sports, music, and reading.
 
-#### Vibe Coding & What I'm Up To
+#### things i'm into
+- **running** — early mornings, no headphones
+- **reading** — dark romance & long-form journalism
+- **music** — mostly country, americana & whatever else sticks → [stats.fm/sydko](https://stats.fm/sydko)
+- **sports** — way too much of it
 
-AI tools made building things genuinely fun again—less fighting boilerplate, more prototyping weird ideas and seeing what actually works.
+#### my teams
+<p align="left">
+  <img src="./logos/canadiens.png" alt="Montreal Canadiens" height="40" />
+  <img src="./logos/49ers.png" alt="San Francisco 49ers" height="40" />
+  <img src="./logos/dodgers.png" alt="Los Angeles Dodgers" height="40" />
+  <img src="./logos/lakers.png" alt="Los Angeles Lakers" height="40" />
+  <img src="./logos/manutd.png" alt="Manchester United" height="40" />
+  <img src="./logos/realmadrid.png" alt="Real Madrid" height="40" />
+  <img src="./logos/ferrari.png" alt="Scuderia Ferrari" height="40" />
+</p>
 
-- **Contributing to [`awesome-ai-game-platforms`](https://github.com/rarelygoeshere/awesome-ai-game-platforms)** — tracking and curating AI-native game platforms, sandboxes, and interactive experiments.
-- **Vibe coding & AI tinkering** — poking at frontier models, testing how they handle math/logic/creative stuff, and spinning up small side projects.
-- **Open-web curating** — testing tools, links, and community resources worth keeping around.
+---
 
-#### Away From the Laptop
-
-Usually out on an unplugged run, watching an unreasonable amount of sports, queueing up good music, or reading long-form data journalism.
+**discord:** `sydko` · **stats.fm:** [sydko](https://stats.fm/sydko)
