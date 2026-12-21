@@ -1,12 +1,12 @@
 ### hey, i'm sydko
 
-just here, mostly living between runs, sports, music, and reading.
+nothing too serious here.
 
 #### things i'm into
-- **running** — early mornings, no headphones
-- **reading** — dark & sports romance, thrillers, non-fiction & long-form journalism
-- **music** — pretty much all genres, whatever hits right
-- **sports** — way too much of it
+- **running** — early mornings, easy miles, no headphones
+- **reading** — dark & sports romance, non-fiction, journalism & whatever else pulls me in
+- **music** — pretty much all genres, always shuffling through something new
+- **sports** — way too much of it across way too many leagues
 - **ai research** — reading papers, testing models & falling down rabbit holes
 
 #### my teams
@@ -21,7 +21,7 @@ just here, mostly living between runs, sports, music, and reading.
   <img src="./logos/realmadrid.png" alt="Real Madrid" title="Real Madrid" height="40" />&nbsp;&nbsp;
   <img src="./logos/ferrari.png" alt="Scuderia Ferrari" title="Scuderia Ferrari" height="40" />
 </p>
-<sub>also following: tennis (alcaraz ❤️) · ufc / wwe / boxing / mma · cricket</sub>
+<sub>also following: tennis (alcaraz ❤️) · ufc / wwe / boxing / mma · always down to watch a new sport</sub>
 
 ---
 
